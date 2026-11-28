@@ -1,0 +1,57 @@
+name: CI & Security Audit
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  secret-scan:
+    name: Secret Scan (Gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks secret detection
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  build-and-test:
+    name: Build & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify no binaries or keystores tracked
+        run: |
+          if git ls-files | grep -E '\.(apk|aab|dex|jks|keystore|p12|pem|key)$|^local\.properties$|^secrets\.properties$|^\.env$'; then
+            echo "Forbidden binary, keystore, or secret file is tracked in git!"
+            exit 1
+          fi
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run unit and Robolectric tests
+        run: gradle :app:testDebugUnitTest --no-daemon
+
+      - name: Verify debug compilation
+        run: gradle :app:assembleDebug --no-daemon
+
+      - name: Run Android Lint
+        run: gradle :app:lintDebug --no-daemon

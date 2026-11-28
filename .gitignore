@@ -1,0 +1,79 @@
+# ================================
+# Android / Kotlin Build Artifacts
+# ================================
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.aar
+*.so
+*.o
+*.obj
+
+# Build & Output Directories
+build/
+**/build/
+app/build/
+.gradle/
+.kotlin/
+out/
+captures/
+generated/
+intermediates/
+outputs/
+release/
+debug/
+.build-outputs/
+.externalNativeBuild/
+.cxx/
+
+# ================================
+# Signing Keys & Credentials
+# ================================
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.der
+debug.keystore
+debug.keystore.base64
+release.keystore*
+my-upload-key.jks
+keystore.properties
+
+# ================================
+# Private Configuration & Secrets
+# ================================
+local.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+!local.properties.example
+!secrets.properties.example
+google-services.json
+**/google-services.json
+credentials.json
+service-account*.json
+*firebase-adminsdk*.json
+
+# ================================
+# IDE, OS, Logs & Tooling Caches
+# ================================
+.idea/
+*.iml
+.vscode/
+.aistudio/
+public/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+hs_err_pid*

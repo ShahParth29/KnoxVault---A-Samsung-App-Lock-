@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Knox Cobalt-Navy rounded badge background for standalone Compose usage -->
+    <path android:pathData="M 0,0 L 108,0 L 108,108 L 0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#194299" android:offset="0.0" />
+                <item android:color="#0C1E47" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp architectural shield (left half bright white, right half cool ice tint for subtle precision) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,23 L 78.5,31.8 C 79.7,32.2 80.5,33.4 80.5,34.7 L 80.5,52.5 C 80.5,67.6 69.2,79.2 55.1,84.6 C 54.4,84.9 53.6,84.9 52.9,84.6 C 38.8,79.2 27.5,67.6 27.5,52.5 L 27.5,34.7 C 27.5,33.4 28.3,32.2 29.5,31.8 Z" />
+
+    <path
+        android:fillColor="#DCE8FF"
+        android:pathData="M 54,23 L 78.5,31.8 C 79.7,32.2 80.5,33.4 80.5,34.7 L 80.5,52.5 C 80.5,67.6 69.2,79.2 55.1,84.6 C 54.7,84.75 54.35,84.83 54,84.83 Z" />
+
+    <!-- Geometric vault keyhole cutout -->
+    <path
+        android:fillColor="#0F2A63"
+        android:pathData="M 54,40 A 7,7 0 1,1 53.99,40 Z" />
+    <path
+        android:fillColor="#0F2A63"
+        android:pathData="M 50.6,51.5 L 57.4,51.5 L 58.3,65.5 C 58.4,66.9 57.3,68 55.9,68 L 52.1,68 C 50.7,68 49.6,66.9 49.7,65.5 Z" />
+
+</vector>

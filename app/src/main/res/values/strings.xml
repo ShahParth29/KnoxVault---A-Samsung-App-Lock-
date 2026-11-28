@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KnoxVault</string>
+    <string name="app_tagline">Lock your apps with Fingerprint and PIN</string>
+    <string name="device_admin_label">KnoxVault App Lock</string>
+    <string name="device_admin_description">Optional Device Owner policy controller for in-place OS and Samsung Knox app locking.</string>
+    <string name="notification_listener_label">KnoxVault Notification Privacy</string>
+    <string name="accessibility_service_label">KnoxVault App Lock</string>
+    <string name="accessibility_service_description">Detects when a protected app opens so KnoxVault can lock it instantly without running a background notification.</string>
+    <string name="biometric_prompt_title">Unlock KnoxVault</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to continue</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+</resources>
